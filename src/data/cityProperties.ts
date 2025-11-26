@@ -1,0 +1,372 @@
+export const cityProperties = {
+  mumbai: [
+    {
+      id: 'mumbai-1',
+      symbol: 'BANDRA-TOWERS',
+      name: 'Bandra Towers',
+      city: 'mumbai',
+      location: 'Bandra West, Mumbai',
+      address: '123 Linking Road, Bandra West, Mumbai, Maharashtra 400050',
+      type: 'Residential',
+      currentPrice: 25000000,
+      priceChange24h: 2.4,
+      totalValue: 50000000,
+      availableShares: 25,
+      description: 'Luxury apartment in the heart of Bandra with modern amenities and sea views.',
+      yearBuilt: 2018,
+      sqft: 4500,
+      bedrooms: 5,
+      bathrooms: 4.5,
+      pricePerSqft: 5555.56,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'mumbai-2',
+      symbol: 'WORLI-HEIGHTS',
+      name: 'Worli Heights',
+      city: 'mumbai',
+      location: 'Worli, Mumbai',
+      address: '456 Sea Face Road, Worli, Mumbai, Maharashtra 400018',
+      type: 'Commercial',
+      currentPrice: 45000000,
+      priceChange24h: 1.8,
+      totalValue: 90000000,
+      availableShares: 20,
+      description: 'Premium commercial office space with panoramic sea views in Worli.',
+      yearBuilt: 2020,
+      sqft: 8000,
+      bedrooms: 0,
+      bathrooms: 4,
+      pricePerSqft: 5625,
+      propertyType: 'Office',
+      images: [
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'mumbai-3',
+      symbol: 'BKC-PLAZA',
+      name: 'BKC Plaza',
+      city: 'mumbai',
+      location: 'Bandra Kurla Complex, Mumbai',
+      address: '789 G Block, BKC, Mumbai, Maharashtra 400051',
+      type: 'Mixed-Use',
+      currentPrice: 35000000,
+      priceChange24h: 3.1,
+      totalValue: 70000000,
+      availableShares: 30,
+      description: 'Mixed-use development in the prime business district of BKC.',
+      yearBuilt: 2019,
+      sqft: 6000,
+      bedrooms: 2,
+      bathrooms: 3,
+      pricePerSqft: 5833.33,
+      propertyType: 'Mixed-Use',
+      images: [
+        'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1600607687644-c8f38a9f3ed5?auto=format&fit=crop&w=1080&q=80'
+      ]
+    }
+  ],
+  hyderabad: [
+    {
+      id: 'hyderabad-1',
+      symbol: 'HITECH-VILLA',
+      name: 'Hitech City Villa',
+      city: 'hyderabad',
+      location: 'Hitech City, Hyderabad',
+      address: '123 Cyber Towers Road, Hitech City, Hyderabad, Telangana 500081',
+      type: 'Residential',
+      currentPrice: 18000000,
+      priceChange24h: 2.8,
+      totalValue: 36000000,
+      availableShares: 20,
+      description: 'Modern villa in the IT hub with smart home features.',
+      yearBuilt: 2021,
+      sqft: 3500,
+      bedrooms: 4,
+      bathrooms: 3.5,
+      pricePerSqft: 5142.86,
+      propertyType: 'Villa',
+      images: [
+        'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'hyderabad-2',
+      symbol: 'GACHIBOWLI-OFFICE',
+      name: 'Gachibowli Office Complex',
+      city: 'hyderabad',
+      location: 'Gachibowli, Hyderabad',
+      address: '456 Financial District, Gachibowli, Hyderabad, Telangana 500032',
+      type: 'Commercial',
+      currentPrice: 28000000,
+      priceChange24h: 1.5,
+      totalValue: 56000000,
+      availableShares: 25,
+      description: 'Premium office space in Hyderabad\'s financial district.',
+      yearBuilt: 2020,
+      sqft: 7000,
+      bedrooms: 0,
+      bathrooms: 6,
+      pricePerSqft: 4000,
+      propertyType: 'Office',
+      images: [
+        'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'hyderabad-3',
+      symbol: 'JUBILEE-HILLS',
+      name: 'Jubilee Hills Residence',
+      city: 'hyderabad',
+      location: 'Jubilee Hills, Hyderabad',
+      address: '789 Road No. 36, Jubilee Hills, Hyderabad, Telangana 500033',
+      type: 'Residential',
+      currentPrice: 22000000,
+      priceChange24h: 3.2,
+      totalValue: 44000000,
+      availableShares: 15,
+      description: 'Luxury residence in the upscale Jubilee Hills area.',
+      yearBuilt: 2019,
+      sqft: 4000,
+      bedrooms: 4,
+      bathrooms: 4,
+      pricePerSqft: 5500,
+      propertyType: 'House',
+      images: [
+        'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80'
+      ]
+    }
+  ],
+  bangalore: [
+    {
+      id: 'bangalore-1',
+      symbol: 'INDIRANAGAR-LOFT',
+      name: 'Indiranagar Loft',
+      city: 'bangalore',
+      location: 'Indiranagar, Bangalore',
+      address: '123 100 Feet Road, Indiranagar, Bangalore, Karnataka 560038',
+      type: 'Residential',
+      currentPrice: 20000000,
+      priceChange24h: 2.1,
+      totalValue: 40000000,
+      availableShares: 18,
+      description: 'Stylish loft apartment in the trendy Indiranagar area.',
+      yearBuilt: 2022,
+      sqft: 3200,
+      bedrooms: 3,
+      bathrooms: 3,
+      pricePerSqft: 6250,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'bangalore-2',
+      symbol: 'WHITEFIELD-TECH',
+      name: 'Whitefield Tech Park',
+      city: 'bangalore',
+      location: 'Whitefield, Bangalore',
+      address: '456 ITPL Main Road, Whitefield, Bangalore, Karnataka 560066',
+      type: 'Commercial',
+      currentPrice: 38000000,
+      priceChange24h: 1.9,
+      totalValue: 76000000,
+      availableShares: 22,
+      description: 'Modern tech park in Bangalore\'s IT hub.',
+      yearBuilt: 2021,
+      sqft: 8500,
+      bedrooms: 0,
+      bathrooms: 8,
+      pricePerSqft: 4470.59,
+      propertyType: 'Office',
+      images: [
+        'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'bangalore-3',
+      symbol: 'KORAMANGALA-HEIGHTS',
+      name: 'Koramangala Heights',
+      city: 'bangalore',
+      location: 'Koramangala, Bangalore',
+      address: '787 80 Feet Road, Koramangala, Bangalore, Karnataka 560095',
+      type: 'Residential',
+      currentPrice: 25000000,
+      priceChange24h: 2.5,
+      totalValue: 50000000,
+      availableShares: 20,
+      description: 'Premium residential complex in the heart of Koramangala.',
+      yearBuilt: 2020,
+      sqft: 4200,
+      bedrooms: 4,
+      bathrooms: 4,
+      pricePerSqft: 5952.38,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1080&q=80'
+      ]
+    }
+  ],
+  delhi: [
+    {
+      id: 'delhi-1',
+      symbol: 'CONNAUGHT-PLACE',
+      name: 'Connaught Place Plaza',
+      city: 'delhi',
+      location: 'Connaught Place, New Delhi',
+      address: '123 Inner Circle, Connaught Place, New Delhi, Delhi 110001',
+      type: 'Commercial',
+      currentPrice: 42000000,
+      priceChange24h: 1.7,
+      totalValue: 84000000,
+      availableShares: 25,
+      description: 'Prime commercial property in Delhi\'s business district.',
+      yearBuilt: 2018,
+      sqft: 7500,
+      bedrooms: 0,
+      bathrooms: 6,
+      pricePerSqft: 5600,
+      propertyType: 'Office',
+      images: [
+        'https://images.unsplash.com/photo-1577970890880-7895f4b6f85f?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'delhi-2',
+      symbol: 'SOUTH-DELHI-VILLA',
+      name: 'South Delhi Luxury Villa',
+      city: 'delhi',
+      location: 'South Delhi, New Delhi',
+      address: '456 Greater Kailash, New Delhi, Delhi 110048',
+      type: 'Residential',
+      currentPrice: 55000000,
+      priceChange24h: 2.3,
+      totalValue: 110000000,
+      availableShares: 12,
+      description: 'Ultra-luxury villa in South Delhi\'s prime residential area.',
+      yearBuilt: 2019,
+      sqft: 6000,
+      bedrooms: 6,
+      bathrooms: 6,
+      pricePerSqft: 9166.67,
+      propertyType: 'Villa',
+      images: [
+        'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'delhi-3',
+      symbol: 'DWARKA-HEIGHTS',
+      name: 'Dwarka Heights',
+      city: 'delhi',
+      location: 'Dwarka, New Delhi',
+      address: '789 Sector 21, Dwarka, New Delhi, Delhi 110075',
+      type: 'Residential',
+      currentPrice: 18000000,
+      priceChange24h: 1.8,
+      totalValue: 36000000,
+      availableShares: 30,
+      description: 'Modern residential complex in Dwarka with excellent connectivity.',
+      yearBuilt: 2021,
+      sqft: 2800,
+      bedrooms: 3,
+      bathrooms: 3,
+      pricePerSqft: 6428.57,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1080&q=80'
+      ]
+    }
+  ],
+  pune: [
+    {
+      id: 'pune-1',
+      symbol: 'KOREGAON-PARK',
+      name: 'Koregaon Park Residence',
+      city: 'pune',
+      location: 'Koregaon Park, Pune',
+      address: '123 North Main Road, Koregaon Park, Pune, Maharashtra 411001',
+      type: 'Residential',
+      currentPrice: 16000000,
+      priceChange24h: 2.6,
+      totalValue: 32000000,
+      availableShares: 20,
+      description: 'Premium residence in Pune\'s upscale Koregaon Park area.',
+      yearBuilt: 2020,
+      sqft: 3000,
+      bedrooms: 3,
+      bathrooms: 3,
+      pricePerSqft: 5333.33,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'pune-2',
+      symbol: 'HINJEWADI-TECH',
+      name: 'Hinjewadi Tech Hub',
+      city: 'pune',
+      location: 'Hinjewadi, Pune',
+      address: '456 Rajiv Gandhi Infotech Park, Hinjewadi, Pune, Maharashtra 411057',
+      type: 'Commercial',
+      currentPrice: 22000000,
+      priceChange24h: 1.4,
+      totalValue: 44000000,
+      availableShares: 25,
+      description: 'Modern office space in Pune\'s IT hub.',
+      yearBuilt: 2021,
+      sqft: 6500,
+      bedrooms: 0,
+      bathrooms: 5,
+      pricePerSqft: 3384.62,
+      propertyType: 'Office',
+      images: [
+        'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1080&q=80'
+      ]
+    },
+    {
+      id: 'pune-3',
+      symbol: 'KOTHRUD-PRESTIGE',
+      name: 'Kothrud Prestige',
+      city: 'pune',
+      location: 'Kothrud, Pune',
+      address: '789 Karve Road, Kothrud, Pune, Maharashtra 411038',
+      type: 'Residential',
+      currentPrice: 14000000,
+      priceChange24h: 2.2,
+      totalValue: 28000000,
+      availableShares: 28,
+      description: 'Premium residential complex in the well-connected Kothrud area.',
+      yearBuilt: 2022,
+      sqft: 2600,
+      bedrooms: 3,
+      bathrooms: 2.5,
+      pricePerSqft: 5384.62,
+      propertyType: 'Apartment',
+      images: [
+        'https://images.unsplash.com/photo-1567496898669-ee935f5f647a?auto=format&fit=crop&w=1080&q=80',
+        'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1080&q=80'
+      ]
+    }
+  ]
+};
